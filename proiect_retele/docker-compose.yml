@@ -1,0 +1,12 @@
+services:
+  server:
+    build: .
+    container_name: ase-csie-server
+    ports:
+      - "8500:8500"
+    networks:
+      - ase-csie-net
+
+networks:
+  ase-csie-net:
+    driver: bridge
